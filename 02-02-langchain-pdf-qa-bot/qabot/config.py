@@ -18,7 +18,7 @@ def ollama_host() -> str:
 
 
 def chat_model() -> str:
-    return os.getenv("OLLAMA_MODEL", "llama3.2")
+    return os.getenv("OLLAMA_MODEL", "gemma3:4b")
 
 
 def embed_model() -> str:
