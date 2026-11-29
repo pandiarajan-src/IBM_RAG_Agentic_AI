@@ -1,0 +1,20 @@
+Name: Elena Vasquez
+Headline: Data Engineer at Meridian Logistics
+Location: Denver, Colorado
+
+About:
+Designs the data pipelines that tell a trucking company where every delivery is. Loves reliable boring systems that never page anyone at 3 a.m.
+
+Experience:
+- Meridian Logistics, Data Engineer (2020-now): moved nightly batch jobs to streaming, so delivery estimates update within a minute.
+- Co-organizer of the Denver Data Engineers meetup (400 members).
+- Open source contributor to a popular workflow scheduler, mostly documentation and bug fixes.
+
+Education:
+- B.S. Computer Engineering, Colorado School of Mines.
+
+Interests:
+Landscape photography on long hikes, tracking down the best green chile in Colorado, and learning Portuguese.
+
+Fun fact:
+Has photographed sunrise from the top of 22 different mountains.

@@ -1,0 +1,21 @@
+Name: Marcus Okafor
+Headline: Senior Product Manager at LedgerLoop
+Location: Chicago, Illinois
+
+About:
+Product manager for a payments app used by freelancers. Believes the best roadmap is built from customer calls, not meetings.
+
+Experience:
+- LedgerLoop, Senior Product Manager (2021-now): launched instant invoicing, now used by 40,000 freelancers.
+- Harbor Bank, Associate Product Manager (2018-2021): redesigned the mobile check-deposit flow.
+- Runs a monthly "bad product teardown" lunch for the product team.
+
+Education:
+- MBA, Kellogg School of Management.
+- B.S. Economics, University of Illinois.
+
+Interests:
+Marathon running (three Chicago Marathons so far), jazz piano, and collecting vintage board games.
+
+Fun fact:
+Plays piano at a neighbourhood jazz jam every second Thursday.

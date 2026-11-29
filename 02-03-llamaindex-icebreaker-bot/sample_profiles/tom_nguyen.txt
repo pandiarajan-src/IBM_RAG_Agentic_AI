@@ -1,0 +1,20 @@
+Name: Tom Nguyen
+Headline: Founder and CEO at GridLeaf
+Location: Seattle, Washington
+
+About:
+Founded GridLeaf to help apartment buildings cut electricity use with simple sensors and a free dashboard. Former software engineer who still reviews pull requests on Fridays.
+
+Experience:
+- GridLeaf, Founder and CEO (2023-now): pilots running in 18 buildings; raised a seed round in 2024.
+- Cloudbase, Software Engineer (2016-2023): worked on the team that made deployments five times faster.
+- Maintainer of an open source library for reading smart-meter data.
+
+Education:
+- B.S. Electrical Engineering, University of Washington.
+
+Interests:
+Beekeeping on a rooftop, home-brewing, and giving talks about climate tech to high school students.
+
+Fun fact:
+Keeps three beehives on his apartment roof and names each colony after a physicist.

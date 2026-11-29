@@ -1,0 +1,22 @@
+Name: Priya Raman
+Headline: Machine Learning Engineer at Northwind Labs
+Location: Austin, Texas
+
+About:
+Builds recommendation systems that help small online shops show shoppers products they actually want.
+Likes turning messy data into something a non-technical teammate can use.
+
+Experience:
+- Northwind Labs, ML Engineer (2022-now): cut the recommendation model's training time from 9 hours to 90 minutes.
+- Brightcart, Data Analyst (2019-2022): built the first sales dashboard used by the whole company.
+- Speaker at PyData Austin 2024 with a talk on explaining model decisions to shop owners.
+
+Education:
+- M.S. Computer Science, University of Texas at Austin.
+- B.Tech Information Technology, Anna University.
+
+Interests:
+Indoor bouldering twice a week, baking sourdough, and mentoring first-generation college students into tech.
+
+Fun fact:
+Once trained a model to sort her sourdough photos into "good crumb" and "needs more time".

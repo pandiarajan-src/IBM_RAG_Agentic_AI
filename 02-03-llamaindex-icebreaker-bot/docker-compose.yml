@@ -1,0 +1,23 @@
+# The app runs in a container; Ollama stays on your host machine.
+#   cp .env.example .env   (optional: override settings)
+#   docker compose up --build     then open http://localhost:7860
+services:
+  icebreaker:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma3:4b}
+      # host.docker.internal = "my host machine" as seen from inside the container
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-nomic-embed-text}
+      ICEBREAKER_TOP_K: ${ICEBREAKER_TOP_K:-4}
+      ICEBREAKER_CHROMA_DIR: /app/data/chroma
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # needed on Linux; harmless on Mac/Windows
+    volumes:
+      - icebreaker_data:/app/data             # keeps ChromaDB across restarts
+    restart: unless-stopped
+
+volumes:
+  icebreaker_data:

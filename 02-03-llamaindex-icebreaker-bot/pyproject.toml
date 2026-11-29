@@ -1,0 +1,25 @@
+[project]
+name = "icebreaker-bot"
+version = "0.1.0"
+description = "Lab 03 - AI icebreaker bot with LlamaIndex, ChromaDB, Ollama and Gradio"
+requires-python = ">=3.11"
+# Pinned so every grad gets the same behaviour. Verified 2026-11-18.
+dependencies = [
+    "llama-index-core==0.14.26",
+    "llama-index-embeddings-ollama==0.11.0",
+    "llama-index-vector-stores-chroma==0.7.0",
+    "chromadb==1.5.9",
+    "gradio==6.32.0",
+    "llama-index-llms-ollama>=0.12.0,<1",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+[tool.uv]
+package = false          # a lab, not a library: install the dependencies only
+link-mode = "copy"       # real copies, not hardlinks: some libraries (nltk) refuse hardlinked files
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
