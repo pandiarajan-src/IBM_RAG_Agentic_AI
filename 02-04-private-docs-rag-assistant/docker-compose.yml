@@ -1,0 +1,28 @@
+# One command starts the whole app (API + UI):
+#     docker compose up --build        then open  http://localhost:8000
+#
+# Ollama stays on YOUR machine (it needs your GPU / Apple silicon); the container calls it
+# over the network. "host.docker.internal" means "the computer that runs Docker".
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma3:4b}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-nomic-embed-text}
+      RAG_CHUNK_SIZE: ${RAG_CHUNK_SIZE:-500}
+      RAG_CHUNK_OVERLAP: ${RAG_CHUNK_OVERLAP:-50}
+      RAG_TOP_K: ${RAG_TOP_K:-4}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # needed on Linux; harmless on Mac and Windows
+    volumes:
+      - rag_data:/app/data                    # ChromaDB + SQLite survive container restarts
+    restart: unless-stopped
+
+volumes:
+  rag_data:
+
+# Linux only: Ollama listens on 127.0.0.1 by default, which containers cannot reach.
+# Start it with:  OLLAMA_HOST=0.0.0.0 ollama serve

@@ -1,0 +1,29 @@
+# Project definition for uv (https://docs.astral.sh/uv/).
+# `uv sync` reads this file + uv.lock and builds .venv with EXACT versions,
+# so every student gets identical behaviour. Never use `pip` in this lab.
+[project]
+name = "private-docs-rag-assistant"
+version = "1.0.0"
+description = "Lab 04 - summarise and question private documents with RAG, LangChain, ChromaDB and a local Ollama LLM"
+requires-python = ">=3.11"          # fastapi and langchain-core 1.x need 3.11+
+dependencies = [
+    "langchain-core==1.8.2",         # Document, prompts, Runnable (LCEL "a | b | c")
+    "langchain-text-splitters==1.1.3",
+    "langchain-ollama==1.1.0",       # ChatOllama + OllamaEmbeddings
+    "langchain-chroma==1.1.0",       # LangChain <-> ChromaDB bridge
+    "chromadb==1.5.9",               # vector database (embedded, saves to a folder)
+    "pypdf==7.1.0",                  # PDF text extraction
+    "httpx==0.28.1",                 # tiny HTTP client (used to list Ollama models)
+    "fastapi==0.163.2",              # REST API
+    "uvicorn==0.54.0",               # server that runs FastAPI
+    "python-multipart==0.0.34",      # lets FastAPI accept file uploads
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

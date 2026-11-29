@@ -1,0 +1,19 @@
+Innovatech Remote Work and Security Guide (fictional - practice document for Exercise 1)
+
+Eligibility
+Employees may work remotely up to three days per week after completing their three-month probation period. Managers approve a fixed remote schedule, and the schedule is reviewed every six months. Team-wide office days are announced at least two weeks in advance.
+
+Equipment
+Innovatech provides a laptop, a monitor and a headset to every remote employee. A home-office allowance of 300 dollars is paid once, after the first successful remote month. Equipment remains company property and must be returned when employment ends.
+
+Network and device security
+All company work must be done on company laptops connected through the corporate VPN. Public Wi-Fi may be used only with the VPN switched on. Disk encryption and automatic screen lock after five minutes are mandatory and cannot be disabled. Never share your laptop with family members or friends.
+
+Handling confidential data
+Customer data must never be copied to personal cloud storage, USB drives or messaging apps. Printing confidential documents at home is forbidden. When a video call covers confidential topics, use headphones and choose a room where no one can overhear you.
+
+Reporting incidents
+If a laptop is lost, stolen or suspected to be infected, report it to the IT security hotline within one hour. Do not try to fix the problem yourself and do not switch off the device unless IT tells you to. Late reporting is treated as a policy violation.
+
+Working hours and availability
+Remote employees keep core hours from 10:00 to 15:00 local time, when they must be reachable on chat. Overtime must be approved in advance by the manager. Everyone is expected to take their full lunch break away from the screen.
