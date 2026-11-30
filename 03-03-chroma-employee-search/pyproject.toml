@@ -1,0 +1,23 @@
+# Project definition for uv (https://docs.astral.sh/uv/).
+# `uv sync` reads this file and builds .venv with the right libraries.
+# Never use `pip` in this lab - uv does the same job, faster and reproducibly.
+[project]
+name = "chroma-employee-search"
+version = "1.0.0"
+description = "Lab 06 - similarity search on employee records with ChromaDB"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb==1.5.9",            # the vector database (runs inside your Python process)
+    "ollama>=0.6",                # talks to your local Ollama: embeddings + gemma3:4b chat
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",                  # the test runner
+]
+
+[tool.pytest.ini_options]
+markers = ["ollama: needs a running local Ollama with nomic-embed-text (and gemma3:4b)"]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
