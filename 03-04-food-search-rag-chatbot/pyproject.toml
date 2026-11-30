@@ -1,0 +1,24 @@
+# Project definition for uv (https://docs.astral.sh/uv/).
+# `uv sync` reads this file and builds .venv with the right libraries.
+# Never use `pip` in this lab - uv does the same job, faster and reproducibly.
+[project]
+name = "food-search-rag-chatbot"
+version = "1.0.0"
+description = "Lab 07 - interactive food search CLI and RAG chatbot with ChromaDB + Ollama"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb==1.5.9",            # the vector database (runs inside your Python process)
+    "numpy>=2",                   # maths: we compute cosine similarity by hand once
+    "ollama>=0.6",                # Python client: talks to your local Ollama (chat AND embeddings)
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",                  # the test runner
+]
+
+[tool.pytest.ini_options]
+markers = ["model: needs a running local Ollama with nomic-embed-text"]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

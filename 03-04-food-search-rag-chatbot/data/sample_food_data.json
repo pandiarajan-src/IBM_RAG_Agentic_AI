@@ -1,0 +1,543 @@
+[
+  {
+    "food_id": 1,
+    "food_name": "Margherita Pizza",
+    "food_description": "Thin crust pizza topped with tomato sauce, fresh mozzarella and basil.",
+    "food_calories_per_serving": 800,
+    "food_nutritional_factors": {
+      "carbohydrates": 90,
+      "protein": 32,
+      "fat": 28
+    },
+    "food_ingredients": [
+      "Pizza dough",
+      "Tomato sauce",
+      "Mozzarella",
+      "Basil",
+      "Olive oil"
+    ],
+    "food_health_benefits": "Tomatoes provide lycopene; basil adds antioxidants.",
+    "cooking_method": "Baking",
+    "cuisine_type": "Italian",
+    "food_features": {
+      "taste": "Savory and cheesy",
+      "texture": "Crisp edge, soft centre",
+      "appearance": "Red, white and green",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 2,
+    "food_name": "Spaghetti Carbonara",
+    "food_description": "Pasta tossed with egg, pecorino cheese, black pepper and crispy pork.",
+    "food_calories_per_serving": 650,
+    "food_nutritional_factors": {
+      "carbohydrates": 70,
+      "protein": 28,
+      "fat": 28
+    },
+    "food_ingredients": [
+      "Spaghetti",
+      "Eggs",
+      "Pecorino cheese",
+      "Guanciale",
+      "Black pepper"
+    ],
+    "food_health_benefits": "Eggs give high-quality protein.",
+    "cooking_method": "Boiling",
+    "cuisine_type": "Italian",
+    "food_features": {
+      "taste": "Rich and salty",
+      "texture": "Silky and chewy",
+      "appearance": "Creamy pale yellow",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 3,
+    "food_name": "Tiramisu",
+    "food_description": "Layered dessert of coffee-soaked ladyfingers and mascarpone cream.",
+    "food_calories_per_serving": 450,
+    "food_nutritional_factors": {
+      "carbohydrates": 45,
+      "protein": 7,
+      "fat": 26
+    },
+    "food_ingredients": [
+      "Ladyfingers",
+      "Mascarpone",
+      "Eggs",
+      "Espresso",
+      "Cocoa powder"
+    ],
+    "food_health_benefits": "Provides calcium from dairy.",
+    "cooking_method": "No-bake",
+    "cuisine_type": "Italian",
+    "food_features": {
+      "taste": "Sweet with coffee bitterness",
+      "texture": "Soft and creamy",
+      "appearance": "Dusted with cocoa",
+      "serving": "Dessert, served cold"
+    }
+  },
+  {
+    "food_id": 4,
+    "food_name": "Caesar Salad",
+    "food_description": "Crisp romaine lettuce with parmesan, croutons and creamy anchovy dressing.",
+    "food_calories_per_serving": 330,
+    "food_nutritional_factors": {
+      "carbohydrates": 14,
+      "protein": 10,
+      "fat": 26
+    },
+    "food_ingredients": [
+      "Romaine lettuce",
+      "Parmesan",
+      "Croutons",
+      "Caesar dressing",
+      "Anchovies"
+    ],
+    "food_health_benefits": "Leafy greens supply vitamin K and fibre.",
+    "cooking_method": "Tossing",
+    "cuisine_type": "American",
+    "food_features": {
+      "taste": "Savory and tangy",
+      "texture": "Crunchy",
+      "appearance": "Green with golden croutons",
+      "serving": "Starter, served cold"
+    }
+  },
+  {
+    "food_id": 5,
+    "food_name": "Grilled Chicken Breast",
+    "food_description": "Lean chicken breast marinated in herbs and grilled until juicy.",
+    "food_calories_per_serving": 280,
+    "food_nutritional_factors": {
+      "carbohydrates": 0,
+      "protein": 53,
+      "fat": 6
+    },
+    "food_ingredients": [
+      "Chicken breast",
+      "Olive oil",
+      "Garlic",
+      "Rosemary",
+      "Lemon"
+    ],
+    "food_health_benefits": "Very high in lean protein and low in carbohydrates.",
+    "cooking_method": "Grilling",
+    "cuisine_type": "American",
+    "food_features": {
+      "taste": "Savory and herby",
+      "texture": "Firm and juicy",
+      "appearance": "Golden with grill marks",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 6,
+    "food_name": "Apple Pie",
+    "food_description": "Flaky pastry filled with cinnamon-spiced baked apples.",
+    "food_calories_per_serving": 320,
+    "food_nutritional_factors": {
+      "carbohydrates": 48,
+      "protein": 3,
+      "fat": 14
+    },
+    "food_ingredients": [
+      "Apples",
+      "Flour",
+      "Butter",
+      "Sugar",
+      "Cinnamon"
+    ],
+    "food_health_benefits": "Apples provide fibre and vitamin C.",
+    "cooking_method": "Baking",
+    "cuisine_type": "American",
+    "food_features": {
+      "taste": "Sweet and spiced",
+      "texture": "Flaky crust, soft filling",
+      "appearance": "Golden brown",
+      "serving": "Dessert, served warm"
+    }
+  },
+  {
+    "food_id": 7,
+    "food_name": "Cheeseburger",
+    "food_description": "Beef patty with melted cheese, lettuce and tomato in a toasted bun.",
+    "food_calories_per_serving": 700,
+    "food_nutritional_factors": {
+      "carbohydrates": 45,
+      "protein": 35,
+      "fat": 40
+    },
+    "food_ingredients": [
+      "Beef patty",
+      "Cheddar cheese",
+      "Burger bun",
+      "Lettuce",
+      "Tomato"
+    ],
+    "food_health_benefits": "Beef is a source of iron and vitamin B12.",
+    "cooking_method": "Grilling",
+    "cuisine_type": "American",
+    "food_features": {
+      "taste": "Savory and smoky",
+      "texture": "Juicy and soft",
+      "appearance": "Brown bun, melted cheese",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 8,
+    "food_name": "Chicken Tikka Masala",
+    "food_description": "Grilled chicken pieces simmered in a spiced tomato-cream sauce.",
+    "food_calories_per_serving": 490,
+    "food_nutritional_factors": {
+      "carbohydrates": 18,
+      "protein": 38,
+      "fat": 28
+    },
+    "food_ingredients": [
+      "Chicken",
+      "Yogurt",
+      "Tomato",
+      "Cream",
+      "Garam masala",
+      "Ginger"
+    ],
+    "food_health_benefits": "Spices such as ginger and turmeric have anti-inflammatory properties.",
+    "cooking_method": "Grilling then simmering",
+    "cuisine_type": "Indian",
+    "food_features": {
+      "taste": "Spicy and creamy",
+      "texture": "Tender chicken, smooth sauce",
+      "appearance": "Orange-red",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 9,
+    "food_name": "Palak Paneer",
+    "food_description": "Soft cheese cubes in a smooth, mildly spiced spinach gravy.",
+    "food_calories_per_serving": 360,
+    "food_nutritional_factors": {
+      "carbohydrates": 14,
+      "protein": 18,
+      "fat": 25
+    },
+    "food_ingredients": [
+      "Spinach",
+      "Paneer",
+      "Onion",
+      "Garlic",
+      "Cumin"
+    ],
+    "food_health_benefits": "Spinach is rich in iron and folate; paneer adds protein.",
+    "cooking_method": "Simmering",
+    "cuisine_type": "Indian",
+    "food_features": {
+      "taste": "Mild and earthy",
+      "texture": "Creamy",
+      "appearance": "Deep green",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 10,
+    "food_name": "Chana Masala",
+    "food_description": "Chickpeas stewed with tomato, onion and warming spices; vegan.",
+    "food_calories_per_serving": 270,
+    "food_nutritional_factors": {
+      "carbohydrates": 40,
+      "protein": 12,
+      "fat": 8
+    },
+    "food_ingredients": [
+      "Chickpeas",
+      "Tomato",
+      "Onion",
+      "Ginger",
+      "Coriander"
+    ],
+    "food_health_benefits": "Chickpeas supply fibre and plant protein.",
+    "cooking_method": "Simmering",
+    "cuisine_type": "Indian",
+    "food_features": {
+      "taste": "Tangy and spicy",
+      "texture": "Soft and hearty",
+      "appearance": "Reddish brown",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 11,
+    "food_name": "Gulab Jamun",
+    "food_description": "Fried milk-solid dumplings soaked in rose-flavoured sugar syrup.",
+    "food_calories_per_serving": 380,
+    "food_nutritional_factors": {
+      "carbohydrates": 55,
+      "protein": 6,
+      "fat": 16
+    },
+    "food_ingredients": [
+      "Milk powder",
+      "Flour",
+      "Sugar",
+      "Cardamom",
+      "Rose water"
+    ],
+    "food_health_benefits": "Provides quick energy; best as an occasional treat.",
+    "cooking_method": "Deep frying",
+    "cuisine_type": "Indian",
+    "food_features": {
+      "taste": "Very sweet",
+      "texture": "Soft and spongy",
+      "appearance": "Dark golden",
+      "serving": "Dessert, served warm"
+    }
+  },
+  {
+    "food_id": 12,
+    "food_name": "California Sushi Roll",
+    "food_description": "Rice rolls filled with crab, avocado and cucumber, wrapped in nori.",
+    "food_calories_per_serving": 255,
+    "food_nutritional_factors": {
+      "carbohydrates": 38,
+      "protein": 9,
+      "fat": 7
+    },
+    "food_ingredients": [
+      "Sushi rice",
+      "Imitation crab",
+      "Avocado",
+      "Cucumber",
+      "Nori"
+    ],
+    "food_health_benefits": "Avocado provides healthy fats; nori provides iodine.",
+    "cooking_method": "Rolling (no cooking)",
+    "cuisine_type": "Japanese",
+    "food_features": {
+      "taste": "Mild and fresh",
+      "texture": "Soft with a slight crunch",
+      "appearance": "Black wrap, white rice",
+      "serving": "Starter, served cold"
+    }
+  },
+  {
+    "food_id": 13,
+    "food_name": "Miso Soup",
+    "food_description": "Light broth of fermented soybean paste with tofu and seaweed.",
+    "food_calories_per_serving": 85,
+    "food_nutritional_factors": {
+      "carbohydrates": 8,
+      "protein": 6,
+      "fat": 3
+    },
+    "food_ingredients": [
+      "Miso paste",
+      "Tofu",
+      "Wakame seaweed",
+      "Green onion",
+      "Dashi"
+    ],
+    "food_health_benefits": "Fermented miso supports gut health.",
+    "cooking_method": "Simmering",
+    "cuisine_type": "Japanese",
+    "food_features": {
+      "taste": "Salty and umami",
+      "texture": "Smooth broth, soft tofu",
+      "appearance": "Cloudy tan",
+      "serving": "Soup, served hot"
+    }
+  },
+  {
+    "food_id": 14,
+    "food_name": "Chicken Teriyaki",
+    "food_description": "Pan-grilled chicken glazed with a sweet soy and ginger sauce.",
+    "food_calories_per_serving": 430,
+    "food_nutritional_factors": {
+      "carbohydrates": 35,
+      "protein": 38,
+      "fat": 14
+    },
+    "food_ingredients": [
+      "Chicken thigh",
+      "Soy sauce",
+      "Mirin",
+      "Ginger",
+      "Sesame seeds"
+    ],
+    "food_health_benefits": "High in protein; ginger aids digestion.",
+    "cooking_method": "Pan-grilling",
+    "cuisine_type": "Japanese",
+    "food_features": {
+      "taste": "Sweet and savory",
+      "texture": "Tender with sticky glaze",
+      "appearance": "Glossy dark brown",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 15,
+    "food_name": "Tacos al Pastor",
+    "food_description": "Corn tortillas with marinated pork, pineapple, onion and cilantro.",
+    "food_calories_per_serving": 520,
+    "food_nutritional_factors": {
+      "carbohydrates": 48,
+      "protein": 28,
+      "fat": 22
+    },
+    "food_ingredients": [
+      "Corn tortilla",
+      "Pork",
+      "Pineapple",
+      "Onion",
+      "Cilantro"
+    ],
+    "food_health_benefits": "Pineapple contains the enzyme bromelain.",
+    "cooking_method": "Grilling",
+    "cuisine_type": "Mexican",
+    "food_features": {
+      "taste": "Smoky, sweet and tangy",
+      "texture": "Soft tortilla, juicy pork",
+      "appearance": "Orange-red pork, yellow pineapple",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 16,
+    "food_name": "Guacamole",
+    "food_description": "Mashed avocado with lime, onion, cilantro and chilli.",
+    "food_calories_per_serving": 180,
+    "food_nutritional_factors": {
+      "carbohydrates": 10,
+      "protein": 2,
+      "fat": 16
+    },
+    "food_ingredients": [
+      "Avocado",
+      "Lime",
+      "Onion",
+      "Cilantro",
+      "Jalapeno"
+    ],
+    "food_health_benefits": "Avocados are rich in monounsaturated fats and potassium.",
+    "cooking_method": "Mashing (no cooking)",
+    "cuisine_type": "Mexican",
+    "food_features": {
+      "taste": "Fresh and zesty",
+      "texture": "Chunky and creamy",
+      "appearance": "Bright green",
+      "serving": "Dip, served cold"
+    }
+  },
+  {
+    "food_id": 17,
+    "food_name": "Black Bean Burrito Bowl",
+    "food_description": "Rice bowl with black beans, corn, salsa and peppers; vegetarian.",
+    "food_calories_per_serving": 460,
+    "food_nutritional_factors": {
+      "carbohydrates": 75,
+      "protein": 16,
+      "fat": 10
+    },
+    "food_ingredients": [
+      "Rice",
+      "Black beans",
+      "Corn",
+      "Salsa",
+      "Bell pepper"
+    ],
+    "food_health_benefits": "Beans give fibre and plant protein.",
+    "cooking_method": "Boiling and saute",
+    "cuisine_type": "Mexican",
+    "food_features": {
+      "taste": "Savory and mild",
+      "texture": "Hearty and soft",
+      "appearance": "Colourful",
+      "serving": "Main course, served warm"
+    }
+  },
+  {
+    "food_id": 18,
+    "food_name": "Greek Salad",
+    "food_description": "Tomato, cucumber, olives and feta dressed with olive oil and oregano.",
+    "food_calories_per_serving": 210,
+    "food_nutritional_factors": {
+      "carbohydrates": 10,
+      "protein": 6,
+      "fat": 17
+    },
+    "food_ingredients": [
+      "Tomato",
+      "Cucumber",
+      "Feta cheese",
+      "Olives",
+      "Olive oil"
+    ],
+    "food_health_benefits": "Olive oil provides heart-healthy fats.",
+    "cooking_method": "Tossing",
+    "cuisine_type": "Greek",
+    "food_features": {
+      "taste": "Fresh and salty",
+      "texture": "Crunchy and creamy",
+      "appearance": "Red, green and white",
+      "serving": "Starter, served cold"
+    }
+  },
+  {
+    "food_id": 19,
+    "food_name": "Pad Thai",
+    "food_description": "Stir-fried rice noodles with shrimp, egg, peanuts and tamarind sauce.",
+    "food_calories_per_serving": 560,
+    "food_nutritional_factors": {
+      "carbohydrates": 75,
+      "protein": 24,
+      "fat": 18
+    },
+    "food_ingredients": [
+      "Rice noodles",
+      "Shrimp",
+      "Egg",
+      "Peanuts",
+      "Tamarind"
+    ],
+    "food_health_benefits": "Shrimp provides lean protein and selenium.",
+    "cooking_method": "Stir-frying",
+    "cuisine_type": "Thai",
+    "food_features": {
+      "taste": "Sweet, sour and savory",
+      "texture": "Chewy noodles, crunchy peanuts",
+      "appearance": "Orange-brown",
+      "serving": "Main course, served hot"
+    }
+  },
+  {
+    "food_id": 20,
+    "food_name": "Fruit Salad",
+    "food_description": "A bowl of fresh seasonal fruit such as berries, melon and orange.",
+    "food_calories_per_serving": 120,
+    "food_nutritional_factors": {
+      "carbohydrates": 30,
+      "protein": 1,
+      "fat": 0
+    },
+    "food_ingredients": [
+      "Strawberries",
+      "Melon",
+      "Orange",
+      "Blueberries",
+      "Mint"
+    ],
+    "food_health_benefits": "Packed with vitamin C and antioxidants; naturally low in fat.",
+    "cooking_method": "No cooking",
+    "cuisine_type": "American",
+    "food_features": {
+      "taste": "Sweet and refreshing",
+      "texture": "Juicy",
+      "appearance": "Rainbow colours",
+      "serving": "Dessert or snack, served cold"
+    }
+  }
+]
