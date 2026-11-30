@@ -1,0 +1,22 @@
+[project]
+name = "similarity-search-by-hand"
+version = "0.1.0"
+description = "Lab 05 - compute L2, dot product and cosine similarity by hand, then use them for search"
+readme = "README.md"
+requires-python = ">=3.10"
+# numpy is the ONLY dependency needed for Steps 1-2 and the tests.
+dependencies = [
+    "numpy>=2.0",
+]
+
+
+[dependency-groups]
+# scipy is used ONLY in tests, to prove our hand-written maths matches a trusted library.
+dev = [
+    "pytest>=8.0",
+    "scipy>=1.11",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
