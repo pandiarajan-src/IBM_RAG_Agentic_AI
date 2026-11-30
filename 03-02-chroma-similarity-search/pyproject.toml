@@ -1,0 +1,23 @@
+# Project definition for uv (https://docs.astral.sh/uv/).
+# `uv sync` reads this file and builds .venv with the right libraries.
+# Never use `pip` in this lab - uv does the same job, faster and reproducibly.
+[project]
+name = "chroma-similarity-search"
+version = "1.0.0"
+description = "Lab 05 - text similarity search with embeddings in ChromaDB"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb==1.5.9",            # the vector database (runs inside your Python process)
+    "ollama>=0.6",                # lets Chroma talk to your local Ollama for embeddings
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",
+]
+
+[tool.pytest.ini_options]
+markers = ["model: needs the real embedding model (local Ollama with nomic-embed-text)"]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
