@@ -1,0 +1,212 @@
+[
+ {
+  "text": "Hi everyone, today we are going to talk about retrieval augmented generation, or RAG for short.",
+  "start": 0.0,
+  "duration": 6.0
+ },
+ {
+  "text": "A large language model knows a lot, but it only knows what it saw during training.",
+  "start": 7.0,
+  "duration": 6.0
+ },
+ {
+  "text": "It has never read your company handbook, your lecture notes or this very video.",
+  "start": 14.0,
+  "duration": 6.0
+ },
+ {
+  "text": "So if you ask about them, it will often guess, and the guess sounds confident but may be wrong.",
+  "start": 21.0,
+  "duration": 6.0
+ },
+ {
+  "text": "That problem is called hallucination, and RAG is the most popular way to reduce it.",
+  "start": 30.0,
+  "duration": 6.0
+ },
+ {
+  "text": "The idea is simple: before the model answers, we look up the relevant facts and hand them over.",
+  "start": 38.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Think of an open book exam. The student does not memorize everything, they know where to look.",
+  "start": 46.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Step one is loading your documents. In this video our document is the transcript of a talk.",
+  "start": 55.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Step two is chunking. We cut the long text into small pieces of about a thousand characters.",
+  "start": 63.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Each piece overlaps the previous one a little, so a sentence cut in half still appears whole somewhere.",
+  "start": 72.0,
+  "duration": 6.0
+ },
+ {
+  "text": "A good chunk size is a trade off. Tiny chunks lose context, huge chunks bury the answer in noise.",
+  "start": 82.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Step three is embedding. An embedding model turns each chunk into a long list of numbers.",
+  "start": 92.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Chunks with similar meaning get similar numbers, like cities that are close together on a map.",
+  "start": 101.0,
+  "duration": 6.0
+ },
+ {
+  "text": "The sentence a cat sat on the mat lands near a kitten rested on the rug, but far from tax law.",
+  "start": 110.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Step four is storing those number lists in a vector database. We use FAISS in this project.",
+  "start": 121.0,
+  "duration": 6.0
+ },
+ {
+  "text": "FAISS was created by Facebook AI Research and it finds the nearest vectors extremely quickly.",
+  "start": 131.0,
+  "duration": 6.0
+ },
+ {
+  "text": "It runs inside your own Python process, so there is no server to install or pay for.",
+  "start": 141.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Step five happens when a user asks a question. We embed the question with the same model.",
+  "start": 150.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Then FAISS returns the top few chunks whose vectors are closest to the question vector.",
+  "start": 160.0,
+  "duration": 6.0
+ },
+ {
+  "text": "This is called similarity search, and it matches meaning rather than exact keywords.",
+  "start": 170.0,
+  "duration": 6.0
+ },
+ {
+  "text": "For example, the question how do I stay safe online can match a chunk about strong passwords.",
+  "start": 180.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Step six is augmentation. We paste the retrieved chunks into a prompt template.",
+  "start": 191.0,
+  "duration": 6.0
+ },
+ {
+  "text": "The prompt tells the model: answer only from this context, and say I do not know otherwise.",
+  "start": 200.0,
+  "duration": 6.0
+ },
+ {
+  "text": "That single instruction is the most important line of the whole system, so write it carefully.",
+  "start": 211.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Step seven is generation. The language model reads the prompt and writes the final answer.",
+  "start": 221.0,
+  "duration": 6.0
+ },
+ {
+  "text": "We run the model locally with Ollama, so your data never leaves your own laptop.",
+  "start": 231.0,
+  "duration": 6.0
+ },
+ {
+  "text": "A temperature of zero makes the model more predictable, which is what we want for question answering.",
+  "start": 241.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Summarization needs one extra trick. A long transcript may not fit in the model's context window.",
+  "start": 252.0,
+  "duration": 6.0
+ },
+ {
+  "text": "The fix is called map reduce. First summarize every big section, then summarize the summaries.",
+  "start": 263.0,
+  "duration": 6.0
+ },
+ {
+  "text": "It is like asking each team member for a one paragraph report, and then writing the executive summary.",
+  "start": 274.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Every chunk also remembers its start time, so the answer can point to the exact moment in the video.",
+  "start": 286.0,
+  "duration": 6.0
+ },
+ {
+  "text": "That makes the tool useful: you can jump straight to the part where the speaker explains something.",
+  "start": 297.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Now let us talk about common mistakes. The first mistake is skipping evaluation.",
+  "start": 308.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Always keep a list of test questions with known answers, and check them after every change.",
+  "start": 317.0,
+  "duration": 6.0
+ },
+ {
+  "text": "The second mistake is retrieving too few chunks. If k is one, a single bad match ruins the answer.",
+  "start": 327.0,
+  "duration": 6.0
+ },
+ {
+  "text": "The third mistake is forgetting that auto generated captions contain errors and no punctuation.",
+  "start": 338.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Names and technical terms are often misspelled in those captions, so search can miss them.",
+  "start": 349.0,
+  "duration": 6.0
+ },
+ {
+  "text": "The fourth mistake is trusting the answer blindly. Always show the sources next to the answer.",
+  "start": 359.0,
+  "duration": 6.0
+ },
+ {
+  "text": "When the user can see the source passage, they can verify the claim in seconds.",
+  "start": 370.0,
+  "duration": 6.0
+ },
+ {
+  "text": "To recap: load, chunk, embed, store, retrieve, augment and generate. Seven steps, one pipeline.",
+  "start": 380.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Once you understand this pipeline, you can swap any part: another model, another database, another data source.",
+  "start": 391.0,
+  "duration": 6.0
+ },
+ {
+  "text": "Thanks for watching, and try building it yourself, because building is the best way to learn.",
+  "start": 402.0,
+  "duration": 6.0
+ }
+]

@@ -1,0 +1,29 @@
+# Project definition for uv (https://docs.astral.sh/uv/).
+# `uv sync` reads this file and builds .venv with the right libraries.
+# Never use `pip` in this lab - uv does the same job, faster and reproducibly.
+[project]
+name = "youtube-summarizer-qa-rag"
+version = "1.0.0"
+description = "Lab 09 - YouTube video summarizer and Q&A bot (RAG) with LangChain, FAISS, Ollama and Gradio"
+requires-python = ">=3.11"
+dependencies = [
+    "youtube-transcript-api>=1.2",   # downloads the subtitles (transcript) of a YouTube video
+    "faiss-cpu>=1.12",               # FAISS: Facebook's fast similarity search library (CPU build)
+    "langchain>=1.0",                # the LangChain core toolkit
+    "langchain-community>=0.4",      # contains the FAISS vector-store wrapper
+    "langchain-ollama>=1.0",         # LangChain <-> local Ollama (chat model + embeddings)
+    "langchain-text-splitters>=1.0", # RecursiveCharacterTextSplitter (the chunker)
+    "gradio>=6",                     # the web page (UI) in ~60 lines of Python
+    "numpy>=2",                      # maths helper (FAISS works on numpy arrays)
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",                     # the test runner
+]
+
+[tool.pytest.ini_options]
+markers = ["model: needs a running local Ollama with gemma3:4b + nomic-embed-text"]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]
