@@ -1,0 +1,59 @@
+name,description,kcal_per_100g,protein_g,carbs_g,fat_g,fiber_g,typical_serving_g
+white rice (cooked),steamed plain white rice,130,2.7,28,0.3,0.4,150
+brown rice (cooked),steamed whole grain brown rice,123,2.7,25.6,1.0,1.6,150
+pasta (cooked),boiled spaghetti or macaroni noodles,158,5.8,31,0.9,1.8,200
+white bread,sliced sandwich bread,265,9,49,3.2,2.7,30
+whole wheat bread,sliced brown wholemeal bread,252,12.5,43,3.5,6,30
+french fries,deep fried potato chips side,312,3.4,41,15,3.8,120
+baked potato,oven baked potato with skin,93,2.5,21,0.1,2.2,170
+sweet potato (baked),orange baked sweet potato,90,2,21,0.2,3.3,130
+beef burger patty,grilled ground beef hamburger patty,250,26,0,15,0,110
+hamburger bun,soft bread roll for burgers,270,9,50,4,2.4,60
+cheeseburger,beef patty with cheese and bun,303,15,30,14,1.3,200
+hot dog sausage,grilled frankfurter sausage without bun,290,10,2,26,0,50
+grilled chicken breast,skinless chicken breast cooked,165,31,0,3.6,0,120
+fried chicken,breaded deep fried chicken with skin,260,19,9,16,0.3,130
+grilled salmon,cooked salmon fillet,206,22,0,12,0,150
+shrimp (cooked),boiled or grilled prawns,99,24,0.2,0.3,0,85
+grilled steak,cooked beef steak,271,25,0,19,0,170
+pork chop,cooked pork loin chop,231,25,0,14,0,130
+bacon,crispy fried bacon strips,541,37,1.4,42,0,15
+boiled egg,hard boiled egg,155,13,1.1,11,0,50
+scrambled eggs,pan cooked scrambled eggs,148,10,1.6,11,0,100
+tofu,firm soybean curd,76,8,1.9,4.8,0.3,120
+black beans (cooked),boiled black beans,132,8.9,23.7,0.5,8.7,130
+lentils (cooked),boiled lentils or dal,116,9,20,0.4,7.9,150
+broccoli (cooked),steamed green broccoli florets,35,2.4,7.2,0.4,3.3,90
+asparagus (cooked),steamed or grilled asparagus spears,22,2.4,4.1,0.2,2,80
+carrot (raw),fresh raw carrot sticks,41,0.9,9.6,0.2,2.8,60
+lettuce salad,green leaf lettuce salad without dressing,15,1.4,2.9,0.2,1.3,80
+tomato,fresh raw tomato slices,18,0.9,3.9,0.2,1.2,100
+cucumber,fresh raw cucumber slices,15,0.7,3.6,0.1,0.5,80
+corn (cooked),sweet corn kernels,96,3.4,21,1.5,2.4,100
+avocado,fresh ripe avocado,160,2,8.5,14.7,6.7,70
+banana,fresh ripe banana,89,1.1,23,0.3,2.6,120
+apple,fresh apple with skin,52,0.3,14,0.2,2.4,180
+orange,fresh orange fruit,47,0.9,12,0.1,2.4,130
+strawberries,fresh strawberries,32,0.7,7.7,0.3,2,100
+grapes,fresh grapes,69,0.7,18,0.2,0.9,90
+cheddar cheese,hard yellow cheese,403,25,1.3,33,0,30
+mozzarella cheese,soft white pizza cheese,280,28,3.1,17,0,30
+whole milk,full fat cow milk drink,61,3.2,4.8,3.3,0,240
+plain yogurt,unsweetened natural yogurt,61,3.5,4.7,3.3,0,150
+cheese pizza,pizza slice with tomato sauce and cheese,266,11,33,10,2.3,110
+sushi roll,rice and fish or vegetable roll,150,5,30,0.7,0.5,150
+beef taco,tortilla with seasoned ground beef,226,10,20,12,2,90
+oatmeal (cooked),porridge made from rolled oats,71,2.5,12,1.5,1.7,240
+pancakes,fluffy griddle pancakes,227,6,28,10,1.2,80
+vanilla ice cream,creamy frozen dessert,207,3.5,24,11,0.7,70
+chocolate cake,frosted chocolate sponge cake slice,371,5,53,16,2.4,95
+dark chocolate,bar of dark chocolate,546,5,61,31,7,25
+chocolate chip cookie,baked sweet biscuit,488,5.7,64,24,2.5,30
+glazed donut,fried ring doughnut with sugar glaze,452,4.9,51,25,1.7,60
+olive oil,cooking oil or salad dressing oil,884,0,0,100,0,14
+butter,dairy spread,717,0.9,0.1,81,0,10
+peanut butter,creamy nut spread,588,25,20,50,6,32
+almonds,raw or roasted almonds,579,21,22,50,12.5,28
+cola soda,sweet fizzy soft drink,42,0,10.6,0,0,330
+orange juice,fresh squeezed orange juice drink,45,0.7,10.4,0.2,0.2,250
+black coffee,plain brewed coffee without milk,1,0.1,0,0,0,240

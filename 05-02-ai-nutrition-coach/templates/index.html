@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+{#
+  index.html - the page the student sees.  It is a TEMPLATE: the parts in double curly
+  braces are filled in by Jinja2 (Python) BEFORE the page is sent to the browser.
+    double braces around a name    -> insert a value (HTML-escaped automatically = safe)
+    percent-tags: if / for / endif / endfor -> simple logic (show this only if..., repeat for each...)
+  Note: we never use the "safe" filter. If the AI wrote a script tag it would show as harmless text.
+  (The original IBM lab used the safe filter on AI output, which is a classic security hole.)
+#}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Nutrition Coach</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script>
+        // Show a "please wait" box when the form is sent (local models take 10-60 seconds).
+        function showLoading() {
+            document.getElementById("loading").style.display = "block";
+            document.getElementById("submit-btn").disabled = true;
+        }
+
+        // Show a preview of the chosen photo BEFORE uploading it.
+        function previewImage(event) {
+            const file = event.target.files[0];
+            const box = document.getElementById("preview");
+            if (!file) { box.innerHTML = ""; return; }
+            const reader = new FileReader();
+            reader.onload = (e) => { box.innerHTML = `<img src="${e.target.result}" alt="Your photo" class="preview">`; };
+            reader.readAsDataURL(file);
+        }
+    </script>
+</head>
+<body>
+<div class="container">
+    <h1>AI Nutrition Coach</h1>
+
+    <form method="POST" action="/analyze" enctype="multipart/form-data" onsubmit="showLoading()">
+        <label for="file">1. Choose a photo of your meal</label>
+        <input type="file" name="file" id="file" accept="image/*" required onchange="previewImage(event)">
+        <div id="preview">
+            {% if image_uri %}<img src="{{ image_uri }}" alt="Analysed photo" class="preview">{% endif %}
+        </div>
+
+        <label for="goal">2. What is your goal?</label>
+        <select name="goal" id="goal">
+            {% for key, text in goals.items() %}
+            <option value="{{ key }}" {% if key == selected_goal %}selected{% endif %}>{{ text }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="question">3. Ask the coach (optional)</label>
+        <input type="text" name="question" id="question" maxlength="300"
+               value="{{ question or 'How many calories are in this food?' }}">
+
+        <button type="submit" id="submit-btn">Analyse my meal</button>
+    </form>
+
+    <div id="loading" class="loading" style="display:none">Looking at your meal... this can take up to a minute on a laptop.</div>
+
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+
+    {% if report %}
+    <div class="result">
+        <h2>Your meal: {{ report.totals.calories }} kcal</h2>
+
+        {# Careful: report.items would be dict.items (a METHOD), so we write report["items"] #}
+        {% if report["items"] %}
+        <table>
+            <thead>
+                <tr><th>Food</th><th>Grams</th><th>kcal</th><th>Protein</th><th>Carbs</th><th>Fat</th><th>Source</th></tr>
+            </thead>
+            <tbody>
+            {% for item in report["items"] %}
+                <tr>
+                    <td>{{ item.seen_as }}
+                        {% if item.matched_to and item.matched_to != item.seen_as %}<br><small>table: {{ item.matched_to }}</small>{% endif %}
+                    </td>
+                    <td>{{ item.grams }}</td>
+                    <td>{{ item.calories }}</td>
+                    {# a missing value (None) is shown as a dash, never as 0 #}
+                    <td>{{ item.protein_g if item.protein_g is not none else "-" }}</td>
+                    <td>{{ item.carbs_g if item.carbs_g is not none else "-" }}</td>
+                    <td>{{ item.fat_g if item.fat_g is not none else "-" }}</td>
+                    <td>{% if item.source == "database" %}<span class="tag db">table</span>{% else %}<span class="tag guess">AI guess</span>{% endif %}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+            <tfoot>
+                <tr><td>Total</td><td></td><td>{{ report.totals.calories }}</td>
+                    <td>{{ report.totals.protein_g }}</td><td>{{ report.totals.carbs_g }}</td><td>{{ report.totals.fat_g }}</td><td></td></tr>
+            </tfoot>
+        </table>
+        {% if report.guessed_count %}
+        <p class="note">{{ report.guessed_count }} item(s) were not in our nutrition table, so their calories are the AI's own (less reliable) guess and have no protein/carbs/fat.</p>
+        {% endif %}
+        {% endif %}
+
+        <h3>Coach says</h3>
+        <p class="advice">{{ report.advice }}</p>
+
+        <p class="disclaimer">These numbers are estimates from a small AI model and a simplified food table. Real values vary with portion size, ingredients and cooking. For personal dietary or medical advice, consult a qualified nutritionist or healthcare provider.</p>
+    </div>
+    {% endif %}
+</div>
+</body>
+</html>

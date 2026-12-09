@@ -1,0 +1,37 @@
+/* style.css - the look of the page. Plain CSS, no framework, so every line is readable. */
+
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #eef2f7; color: #333; margin: 0; }
+
+.container { width: 90%; max-width: 760px; margin: 40px auto; background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,.1); }
+
+h1 { text-align: center; color: #1f7a4d; margin-top: 0; }
+
+/* The form: every label/input stacked vertically */
+form { display: flex; flex-direction: column; gap: 8px; }
+label { font-weight: 600; margin-top: 10px; color: #555; }
+input[type="text"], input[type="file"], select { padding: 10px; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px; }
+button { margin-top: 16px; padding: 12px; font-size: 1rem; color: #fff; background: #1f7a4d; border: 0; border-radius: 6px; cursor: pointer; }
+button:hover { background: #17603c; }
+button:disabled { background: #999; cursor: wait; }
+
+.preview { max-width: 60%; display: block; margin: 10px auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+
+.loading { margin-top: 16px; padding: 12px; text-align: center; background: #fff8e1; border: 1px solid #f0d98c; border-radius: 6px; color: #8a5a00; }
+.error { margin-top: 16px; padding: 12px; background: #fdecea; border: 1px solid #f5c2c0; border-radius: 6px; color: #8a1f1b; }
+
+/* The result card */
+.result { margin-top: 24px; padding: 18px; background: #f3faf6; border: 1px solid #1f7a4d; border-radius: 8px; }
+.result h2 { margin-top: 0; color: #1f7a4d; }
+
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { padding: 6px 8px; border-bottom: 1px solid #d8e6dd; text-align: left; vertical-align: top; }
+tfoot td { font-weight: 700; border-top: 2px solid #1f7a4d; }
+small { color: #777; }
+
+.tag { padding: 2px 8px; border-radius: 10px; font-size: .8rem; }
+.tag.db { background: #d5f0e0; color: #14532d; }      /* value came from the nutrition table */
+.tag.guess { background: #ffe9c2; color: #8a5a00; }   /* value is the AI's own guess */
+
+.advice { white-space: pre-wrap; }  /* keep the line breaks the coach wrote */
+.note { font-size: .9rem; color: #8a5a00; }
+.disclaimer { font-size: .8rem; color: #777; margin-bottom: 0; }
