@@ -1,0 +1,32 @@
+# Project definition for uv (https://docs.astral.sh/uv/).
+# `uv sync` reads this file and builds .venv with the right libraries.
+# Never use `pip` in this lab - uv does the same job, faster and reproducibly.
+#
+# The original IBM lab pinned old versions (transformers==4.35.2, torch==2.1.1 ...).
+# We do the opposite: ">=" means "this version or NEWER", so `uv sync` takes the
+# latest releases, and `uv.lock` then records exactly what was installed.
+[project]
+name = "ai-meeting-assistant"
+version = "1.1.0"
+description = "Lab 10 - AI meeting assistant: Whisper + Ollama gemma3:4b + LangChain + Gradio"
+requires-python = ">=3.14"           # the newest Python 3.14.x (or above) that pyenv has installed
+dependencies = [
+    "transformers>=5",               # Hugging Face: downloads and runs the Whisper speech-to-text model
+    "torch>=2.5",                    # the maths engine Whisper runs on (PyTorch)
+    "gradio>=6",                     # the web page (UI) in ~60 lines of Python
+    "langchain-core>=1.0",           # PromptTemplate, RunnablePassthrough and the `a | b | c` chain
+    "langchain-ollama>=1.0",         # LangChain <-> your local Ollama (gemma3:4b + nomic-embed-text)
+    "langchain-text-splitters>=1.0", # cuts a long transcript into LLM-sized pieces
+    "requests>=2",                   # downloads the sample audio in Step 1
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",                     # the test runner
+]
+
+[tool.pytest.ini_options]
+markers = ["model: needs a running local Ollama with gemma3:4b"]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

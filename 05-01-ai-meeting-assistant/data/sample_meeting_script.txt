@@ -1,0 +1,7 @@
+Good morning everyone. This is the sprint planning meeting for the inventory app. Let us start with the status. Priya finished the login page last week, and it is already merged. Sam said the database migration is about eighty percent done, and he expects to finish it by Wednesday.
+
+Now the decisions. We decided to use SQLite for the first release, because it is simple and needs no server. We will move to Postgres later if the number of users grows. We also decided to drop the dark mode feature from this sprint.
+
+Next, the action items. Priya, please write the unit tests for the login page and send them to Sam for review by Friday. Sam, please finish the database migration by Wednesday and update the deployment guide. Lee, you will book a demo with the client for next Tuesday, and share the agenda one day before.
+
+One open question remains. Nobody knows yet if the client needs Spanish language support. Lee will ask the client during the demo. That is all for today. Thank you everyone, and see you on Monday.
