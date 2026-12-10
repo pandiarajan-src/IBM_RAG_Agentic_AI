@@ -1,0 +1,306 @@
+[
+  {
+    "Image": "outfit-01.png",
+    "Outfit": "Red cocktail dress",
+    "Style": "formal evening",
+    "Item Name": "Red satin cocktail dress",
+    "Price": 89.0,
+    "Link": "https://shop.example.com/outfit-01/item-1"
+  },
+  {
+    "Image": "outfit-01.png",
+    "Outfit": "Red cocktail dress",
+    "Style": "formal evening",
+    "Item Name": "Black pointed heels",
+    "Price": 59.0,
+    "Link": "https://shop.example.com/outfit-01/item-2"
+  },
+  {
+    "Image": "outfit-02.png",
+    "Outfit": "Yellow tee and blue jeans",
+    "Style": "casual",
+    "Item Name": "Yellow cotton t-shirt",
+    "Price": 19.0,
+    "Link": "https://shop.example.com/outfit-02/item-1"
+  },
+  {
+    "Image": "outfit-02.png",
+    "Outfit": "Yellow tee and blue jeans",
+    "Style": "casual",
+    "Item Name": "Blue denim jeans",
+    "Price": 49.0,
+    "Link": "https://shop.example.com/outfit-02/item-2"
+  },
+  {
+    "Image": "outfit-02.png",
+    "Outfit": "Yellow tee and blue jeans",
+    "Style": "casual",
+    "Item Name": "White canvas sneakers",
+    "Price": 45.0,
+    "Link": "https://shop.example.com/outfit-02/item-3"
+  },
+  {
+    "Image": "outfit-03.png",
+    "Outfit": "White blouse and black trousers",
+    "Style": "business formal",
+    "Item Name": "White silk blouse",
+    "Price": 55.0,
+    "Link": "https://shop.example.com/outfit-03/item-1"
+  },
+  {
+    "Image": "outfit-03.png",
+    "Outfit": "White blouse and black trousers",
+    "Style": "business formal",
+    "Item Name": "Black tailored trousers",
+    "Price": 70.0,
+    "Link": "https://shop.example.com/outfit-03/item-2"
+  },
+  {
+    "Image": "outfit-03.png",
+    "Outfit": "White blouse and black trousers",
+    "Style": "business formal",
+    "Item Name": "Black leather loafers",
+    "Price": 80.0,
+    "Link": "https://shop.example.com/outfit-03/item-3"
+  },
+  {
+    "Image": "outfit-03.png",
+    "Outfit": "White blouse and black trousers",
+    "Style": "business formal",
+    "Item Name": "Black leather handbag",
+    "Price": 120.0,
+    "Link": "https://shop.example.com/outfit-03/item-4"
+  },
+  {
+    "Image": "outfit-04.png",
+    "Outfit": "Green sundress with straw hat",
+    "Style": "summer casual",
+    "Item Name": "Green cotton sundress",
+    "Price": 45.0,
+    "Link": "https://shop.example.com/outfit-04/item-1"
+  },
+  {
+    "Image": "outfit-04.png",
+    "Outfit": "Green sundress with straw hat",
+    "Style": "summer casual",
+    "Item Name": "Brown leather sandals",
+    "Price": 39.0,
+    "Link": "https://shop.example.com/outfit-04/item-2"
+  },
+  {
+    "Image": "outfit-04.png",
+    "Outfit": "Green sundress with straw hat",
+    "Style": "summer casual",
+    "Item Name": "Wide straw hat",
+    "Price": 25.0,
+    "Link": "https://shop.example.com/outfit-04/item-3"
+  },
+  {
+    "Image": "outfit-05.png",
+    "Outfit": "Black top, red skirt, boots",
+    "Style": "edgy casual",
+    "Item Name": "Black fitted top",
+    "Price": 22.0,
+    "Link": "https://shop.example.com/outfit-05/item-1"
+  },
+  {
+    "Image": "outfit-05.png",
+    "Outfit": "Black top, red skirt, boots",
+    "Style": "edgy casual",
+    "Item Name": "Red pleated mini skirt",
+    "Price": 38.0,
+    "Link": "https://shop.example.com/outfit-05/item-2"
+  },
+  {
+    "Image": "outfit-05.png",
+    "Outfit": "Black top, red skirt, boots",
+    "Style": "edgy casual",
+    "Item Name": "Black ankle boots",
+    "Price": 95.0,
+    "Link": "https://shop.example.com/outfit-05/item-3"
+  },
+  {
+    "Image": "outfit-06.png",
+    "Outfit": "Purple hoodie and grey joggers",
+    "Style": "sporty athleisure",
+    "Item Name": "Purple fleece hoodie",
+    "Price": 52.0,
+    "Link": "https://shop.example.com/outfit-06/item-1"
+  },
+  {
+    "Image": "outfit-06.png",
+    "Outfit": "Purple hoodie and grey joggers",
+    "Style": "sporty athleisure",
+    "Item Name": "Grey jogger pants",
+    "Price": 40.0,
+    "Link": "https://shop.example.com/outfit-06/item-2"
+  },
+  {
+    "Image": "outfit-06.png",
+    "Outfit": "Purple hoodie and grey joggers",
+    "Style": "sporty athleisure",
+    "Item Name": "White running shoes",
+    "Price": 85.0,
+    "Link": "https://shop.example.com/outfit-06/item-3"
+  },
+  {
+    "Image": "outfit-07.png",
+    "Outfit": "Pink top and white skirt",
+    "Style": "light feminine",
+    "Item Name": "Pink ruffle blouse",
+    "Price": 34.0,
+    "Link": "https://shop.example.com/outfit-07/item-1"
+  },
+  {
+    "Image": "outfit-07.png",
+    "Outfit": "Pink top and white skirt",
+    "Style": "light feminine",
+    "Item Name": "White A-line skirt",
+    "Price": 36.0,
+    "Link": "https://shop.example.com/outfit-07/item-2"
+  },
+  {
+    "Image": "outfit-07.png",
+    "Outfit": "Pink top and white skirt",
+    "Style": "light feminine",
+    "Item Name": "Pink flats",
+    "Price": 42.0,
+    "Link": "https://shop.example.com/outfit-07/item-3"
+  },
+  {
+    "Image": "outfit-07.png",
+    "Outfit": "Pink top and white skirt",
+    "Style": "light feminine",
+    "Item Name": "Pink bucket hat",
+    "Price": 20.0,
+    "Link": "https://shop.example.com/outfit-07/item-4"
+  },
+  {
+    "Image": "outfit-08.png",
+    "Outfit": "Navy blazer and beige chinos",
+    "Style": "smart casual",
+    "Item Name": "Navy wool blazer",
+    "Price": 140.0,
+    "Link": "https://shop.example.com/outfit-08/item-1"
+  },
+  {
+    "Image": "outfit-08.png",
+    "Outfit": "Navy blazer and beige chinos",
+    "Style": "smart casual",
+    "Item Name": "Beige chino pants",
+    "Price": 60.0,
+    "Link": "https://shop.example.com/outfit-08/item-2"
+  },
+  {
+    "Image": "outfit-08.png",
+    "Outfit": "Navy blazer and beige chinos",
+    "Style": "smart casual",
+    "Item Name": "Brown leather shoes",
+    "Price": 110.0,
+    "Link": "https://shop.example.com/outfit-08/item-3"
+  },
+  {
+    "Image": "outfit-08.png",
+    "Outfit": "Navy blazer and beige chinos",
+    "Style": "smart casual",
+    "Item Name": "Tan messenger bag",
+    "Price": 90.0,
+    "Link": "https://shop.example.com/outfit-08/item-4"
+  },
+  {
+    "Image": "outfit-09.png",
+    "Outfit": "Orange top, blue skirt, brown boots",
+    "Style": "casual autumn",
+    "Item Name": "Orange knit top",
+    "Price": 30.0,
+    "Link": "https://shop.example.com/outfit-09/item-1"
+  },
+  {
+    "Image": "outfit-09.png",
+    "Outfit": "Orange top, blue skirt, brown boots",
+    "Style": "casual autumn",
+    "Item Name": "Blue denim skirt",
+    "Price": 41.0,
+    "Link": "https://shop.example.com/outfit-09/item-2"
+  },
+  {
+    "Image": "outfit-09.png",
+    "Outfit": "Orange top, blue skirt, brown boots",
+    "Style": "casual autumn",
+    "Item Name": "Brown suede boots",
+    "Price": 99.0,
+    "Link": "https://shop.example.com/outfit-09/item-3"
+  },
+  {
+    "Image": "outfit-10.png",
+    "Outfit": "White dress and silver heels",
+    "Style": "bridal / formal",
+    "Item Name": "White chiffon gown",
+    "Price": 160.0,
+    "Link": "https://shop.example.com/outfit-10/item-1"
+  },
+  {
+    "Image": "outfit-10.png",
+    "Outfit": "White dress and silver heels",
+    "Style": "bridal / formal",
+    "Item Name": "Silver strappy heels",
+    "Price": 75.0,
+    "Link": "https://shop.example.com/outfit-10/item-2"
+  },
+  {
+    "Image": "outfit-11.png",
+    "Outfit": "Grey sweater, black pants, beanie",
+    "Style": "winter casual",
+    "Item Name": "Grey wool sweater",
+    "Price": 58.0,
+    "Link": "https://shop.example.com/outfit-11/item-1"
+  },
+  {
+    "Image": "outfit-11.png",
+    "Outfit": "Grey sweater, black pants, beanie",
+    "Style": "winter casual",
+    "Item Name": "Black slim pants",
+    "Price": 44.0,
+    "Link": "https://shop.example.com/outfit-11/item-2"
+  },
+  {
+    "Image": "outfit-11.png",
+    "Outfit": "Grey sweater, black pants, beanie",
+    "Style": "winter casual",
+    "Item Name": "Black winter boots",
+    "Price": 90.0,
+    "Link": "https://shop.example.com/outfit-11/item-3"
+  },
+  {
+    "Image": "outfit-11.png",
+    "Outfit": "Grey sweater, black pants, beanie",
+    "Style": "winter casual",
+    "Item Name": "Black knit beanie",
+    "Price": 16.0,
+    "Link": "https://shop.example.com/outfit-11/item-4"
+  },
+  {
+    "Image": "outfit-12.png",
+    "Outfit": "Teal top and yellow skirt",
+    "Style": "bright casual",
+    "Item Name": "Teal cotton top",
+    "Price": 24.0,
+    "Link": "https://shop.example.com/outfit-12/item-1"
+  },
+  {
+    "Image": "outfit-12.png",
+    "Outfit": "Teal top and yellow skirt",
+    "Style": "bright casual",
+    "Item Name": "Yellow midi skirt",
+    "Price": 39.0,
+    "Link": "https://shop.example.com/outfit-12/item-2"
+  },
+  {
+    "Image": "outfit-12.png",
+    "Outfit": "Teal top and yellow skirt",
+    "Style": "bright casual",
+    "Item Name": "White sneakers",
+    "Price": 55.0,
+    "Link": "https://shop.example.com/outfit-12/item-3"
+  }
+]

@@ -1,0 +1,30 @@
+# Project definition for uv (https://docs.astral.sh/uv/).
+# `uv sync` reads this file and builds .venv with the right libraries.
+# Never use `pip` in this lab - uv does the same job, faster and reproducibly.
+#
+# The original IBM lab pinned old versions. We do the opposite: ">=" means
+# "this version or NEWER", so `uv sync` takes the latest releases, and
+# `uv.lock` then records exactly what was installed.
+[project]
+name = "style-finder"
+version = "1.0.0"
+description = "Lab 11 - Style Finder: multimodal RAG with Ollama gemma3:4b + nomic-embed-text + ChromaDB + Gradio"
+requires-python = ">=3.14"     # the newest Python 3.14.x (or above) that pyenv has installed
+dependencies = [
+    "ollama>=0.6",             # Python client for your local Ollama (vision chat + embeddings)
+    "chromadb>=1.0",           # the vector database (stores + searches embeddings)
+    "gradio>=6",               # the web page (UI) in ~60 lines of Python
+    "pillow>=11",              # opens / resizes / draws images
+    "numpy>=2",                # vector maths (used in the by-hand cosine demo)
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",               # the test runner
+]
+
+[tool.pytest.ini_options]
+markers = ["model: needs a running local Ollama with gemma3:4b and nomic-embed-text"]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]
