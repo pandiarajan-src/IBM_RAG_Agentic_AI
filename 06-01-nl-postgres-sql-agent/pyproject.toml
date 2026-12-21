@@ -1,0 +1,27 @@
+# Dependencies for this lab.  Managed ONLY with uv (never call pip directly):
+#     uv sync          -> creates .venv and installs everything below
+#     uv run <command> -> runs a command inside that .venv
+[project]
+name = "nl-postgres-sql-agent"
+version = "0.1.0"
+description = "Lab 12: ask a Postgres database questions in plain English using a LangChain SQL agent and a local Ollama model"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0",            # core agent building blocks
+    "langchain-classic>=1.0",    # the AgentExecutor that create_sql_agent returns
+    "langchain-community>=0.4",  # SQLDatabase + create_sql_agent + SQL tools
+    "langchain-openai>=1.0",     # ChatOpenAI: talk to the OpenAI API
+    "psycopg[binary]>=3.2",      # Postgres driver (the "binary" extra needs no compiler)
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+# This lab is a set of scripts, not a package to publish.
+[tool.uv]
+package = false
