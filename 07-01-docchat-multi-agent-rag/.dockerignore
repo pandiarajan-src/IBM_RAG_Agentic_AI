@@ -1,0 +1,7 @@
+.venv
+.env
+.chroma
+.cache
+__pycache__
+.pytest_cache
+.DS_Store

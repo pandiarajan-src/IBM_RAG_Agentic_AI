@@ -1,0 +1,15 @@
+# docker compose up --build     then open http://127.0.0.1:7860
+services:
+  docchat:
+    build: .
+    ports:
+      - "127.0.0.1:7860:7860"          # reachable from your Mac only
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434   # the Ollama on your Mac
+      LLM_PROVIDER: ${LLM_PROVIDER:-}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-}
+    volumes:
+      - docchat-data:/app/.chroma
+volumes:
+  docchat-data:
